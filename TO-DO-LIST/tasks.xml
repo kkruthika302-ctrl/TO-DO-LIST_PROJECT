@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tasks>
+  <task>
+    <id>1</id>
+    <n>Buy groceries</n>
+    <status>pending</status>
+    <priority>normal</priority>
+    <due_date>2025-12-31</due_date>
+    <type>task</type>
+  </task>
+  <task>
+    <id>2</id>
+    <n>Morning workout</n>
+    <status>pending</status>
+    <priority>high</priority>
+    <due_date></due_date>
+    <type>daily</type>
+  </task>
+</tasks>
